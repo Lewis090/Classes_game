@@ -1,0 +1,10 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project:/Assets/UI/Styles/MainStyles.uss" />
+    <ui:VisualElement class="root-container">
+        <ui:Label text="Food Express" class="header-text" />
+        <ui:TextField name="email-field" label="Email" class="input-field" />
+        <ui:TextField name="password-field" label="Senha" password="true" class="input-field" />
+        <ui:Button name="login-button" text="Entrar" class="primary-button" />
+        <ui:Button name="goto-signup-button" text="Criar nova conta" class="secondary-button" />
+    </ui:VisualElement>
+</ui:UXML>
